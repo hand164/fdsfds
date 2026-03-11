@@ -1,0 +1,119 @@
+/* style.css */
+
+/* 全局 */
+body {
+    margin: 0;
+    font-family: "PingFang SC", Arial, sans-serif;
+    background-color: #faf8f4;
+    color: #333;
+}
+
+/* 顶部导航栏居中 */
+nav {
+    width: 100%;
+    background: white;
+    padding: 20px 0;
+    display: flex;
+    justify-content: center; /* 居中 */
+    gap: 50px;               /* 链接间距 */
+    font-size: 18px;
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 10;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+}
+
+nav a {
+    text-decoration: none;
+    color: #333;
+    font-weight: 500;
+    transition: color 0.25s;
+}
+
+nav a:hover { color: #000; }
+
+nav a.active {
+    font-weight: 700;
+    color: #000;
+}
+
+/* 导航占位 */
+.nav-placeholder { height: 80px; }
+
+/* Banner */
+header {
+    height: 70vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding-left: 80px;
+    color: white;
+    text-shadow: 0 2px 6px rgba(0,0,0,0.4);
+    background-size: cover;
+    background-position: center;
+}
+
+header h1 { font-size: 52px; margin: 0; }
+header p { font-size: 20px; margin-top: 12px; opacity: 0.95; }
+
+/* 标题 */
+.title { text-align: center; font-size: 34px; font-weight: 600; margin-bottom: 15px; }
+.subtitle { text-align: center; font-size: 16px; color: #777; margin-bottom: 50px; }
+
+/* 产品展示 */
+.products {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+    justify-content: center;
+    margin-bottom: 50px;
+}
+
+.card {
+    width: 200px;
+    background: white;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+    transition: transform 0.25s;
+    text-align: center;
+    cursor: pointer;
+}
+
+.card img {
+    width: 100%;
+    border-radius: 10px 10px 0 0;
+}
+
+.card:hover { transform: translateY(-6px); }
+
+.card-title { font-size: 18px; font-weight: bold; padding: 18px 10px; }
+
+/* 工厂展示 */
+.factory {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+    margin-bottom: 50px;
+}
+
+.factory img {
+    width: 33%;
+    border-radius: 10px;
+}
+
+/* 联系方式 */
+.contact-box {
+    margin-top: 40px;
+    padding: 30px;
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+    max-width: 800px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.contact-box p { margin: 10px 0; font-size: 16px; }
